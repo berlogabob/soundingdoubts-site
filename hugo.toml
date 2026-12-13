@@ -12,6 +12,17 @@ disableKinds = ["taxonomy", "term", "RSS"]
   phone = "+351 913 436 987"
   address = "Rua Aniceto do Rosário, 8 2º Esq., 2700-059 Amadora, Portugal"
 
+  toolsLive = false  # footer "Log in" links; shown on the preview until set to true
+  [[params.tools]]
+    name = "Webmail"
+    url = "https://webmail.soundingdoubts.pt/"
+  [[params.tools]]
+    name = "Cloud (Nextcloud)"
+    url = "https://cloud.soundingdoubts.pt/"
+  [[params.tools]]
+    name = "p5.js"
+    url = "https://p5js.soundingdoubts.pt/"
+
 [menus]
   [[menus.main]]
     name = "Services"

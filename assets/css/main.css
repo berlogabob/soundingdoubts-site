@@ -110,3 +110,12 @@ nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--brand)
 .palette-strip span:nth-child(1){background:#ffc100}.palette-strip span:nth-child(2){background:#ff9a00}.palette-strip span:nth-child(3){background:#ff7400}.palette-strip span:nth-child(4){background:#ff4d00}.palette-strip span:nth-child(5){background:#ff0000}
 .m-card-front{position:relative}
 .card-strip{position:absolute;left:0;right:0;bottom:0;height:8px}
+/* projects */
+.projects{display:grid;gap:3rem 2.5rem;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));padding-bottom:6rem}
+.projects-small{padding-bottom:0}
+.project{display:flex;gap:1.25rem;align-items:flex-start}
+.project-icon{width:72px;height:72px;flex:none;border-radius:16px}
+.project h2{font-size:1.75rem;margin:0 0 .25rem}
+.project .muted{margin:0 0 .75rem;font-size:1rem}
+.project p{font-size:1rem}
+.project-links{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem}

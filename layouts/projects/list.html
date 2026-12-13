@@ -1,0 +1,2 @@
+{{ define "main" }}<section class="wide page-head"><h1>{{ .Title }}</h1>{{ .Content }}</section>
+<div class="wide projects">{{ range .Pages.ByWeight }}{{ partial "project.html" . }}{{ end }}</div>{{ end }}

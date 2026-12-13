@@ -27,6 +27,10 @@
       <h2>Info</h2>
       <p>{{ range site.Menus.main }}<a href="{{ .URL }}">{{ .Name }}</a><br>{{ end }}<a href="{{ "privacy-policy/" | relURL }}">Privacy Policy</a></p>
     </div>
+    {{ if or site.Params.toolsLive (eq hugo.Environment "preview") }}<div>
+      <h2>Log in</h2>
+      <p>{{ range site.Params.tools }}<a href="{{ .url }}" rel="noopener">{{ .name }}</a><br>{{ end }}</p>
+    </div>{{ end }}
   </div>
   <p class="wide muted small">© {{ now.Year }} Sounding Doubts, Unipessoal, Lda</p>
 </footer>

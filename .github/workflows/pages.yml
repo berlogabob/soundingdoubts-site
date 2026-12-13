@@ -21,7 +21,7 @@ jobs:
           extended: true
       - id: pages
         uses: actions/configure-pages@v5
-      - run: hugo --minify --environment preview --baseURL "${{ steps.pages.outputs.base_url }}/"
+      - run: hugo --minify --buildDrafts --environment preview --baseURL "${{ steps.pages.outputs.base_url }}/"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./public
