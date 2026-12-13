@@ -5,13 +5,13 @@
 </head>
 <body>
 <header class="wrap">
-  <a class="logo" href="{{ "/" | relURL }}">{{ site.Title }}</a>
+  <a class="logo" href="{{ "" | relURL }}">{{ site.Title }}</a>
   <nav>{{ range site.Menus.main }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end }}</nav>
 </header>
 <main class="wrap">{{ block "main" . }}{{ end }}</main>
 <footer class="wrap">
   <p>{{ site.Params.address }} · <a href="tel:{{ replace site.Params.phone " " "" }}">{{ site.Params.phone }}</a></p>
-  <p><a href="{{ "/privacy-policy/" | relURL }}">Privacy Policy</a> · © {{ now.Year }} {{ site.Title }}</p>
+  <p><a href="{{ "privacy-policy/" | relURL }}">Privacy Policy</a> · © {{ now.Year }} {{ site.Title }}</p>
 </footer>
 </body>
 </html>
