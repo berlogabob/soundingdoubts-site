@@ -1,0 +1,10 @@
+{{ define "main" }}<article class="wide member">
+  <div class="member-photo">{{ with .Resources.GetMatch "photo.*" }}{{ $img := .Fill "800x800 webp q80" }}<img src="{{ $img.RelPermalink }}" width="400" height="400" alt="{{ $.Params.photo_alt | default "" }}">{{ else }}<div class="person-mark"><img src="{{ printf "logo/concepts/symbol-%s%s.svg" site.Params.logo site.Params.logoColor | relURL }}" width="128" height="128" alt=""></div>{{ end }}</div>
+  <div class="member-text">
+    <p class="eyebrow"><a href="{{ "team/" | relURL }}">Team</a></p>
+    <h1>{{ .Title }}</h1>{{ with .Params.role }}<p class="muted member-role">{{ . }}</p>{{ end }}
+    {{ .Content }}
+    {{ with .Params.links }}<p class="project-links">{{ range . }}<a href="{{ .url }}" rel="noopener">{{ .name }}</a>{{ end }}</p>{{ end }}
+    <p class="small"><a href="{{ "team/" | relURL }}">← All team members</a></p>
+  </div>
+</article>{{ end }}

@@ -36,3 +36,11 @@ disableKinds = ["taxonomy", "term", "RSS"]
     name = "Contacts"
     pageRef = "/contacts"
     weight = 30
+
+# Member pages under /team/ are built only where params.teamPages is true (preview); live keeps the grid only until approved.
+[[cascade]]
+  [cascade._target]
+    path = "/team/*"
+  [cascade.build]
+    render = "never"
+    list = "always"

@@ -119,3 +119,14 @@ nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--brand)
 .project .muted{margin:0 0 .75rem;font-size:1rem}
 .project p{font-size:1rem}
 .project-links{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem}
+/* team member pages */
+.person h2 a{text-decoration:none}
+.person h2 a:hover{text-decoration:underline;text-decoration-color:var(--brand)}
+.member{display:grid;gap:2.5rem 4rem;padding-top:clamp(3rem,8vw,6rem);padding-bottom:6rem;grid-template-columns:1fr}
+@media (min-width:52rem){.member{grid-template-columns:minmax(16rem,2fr) 3fr;align-items:start}}
+.member-photo img,.member-photo .person-mark{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:var(--base-2)}
+.member-photo .person-mark img{width:35%}
+.member-text{max-width:40rem}
+.member-text h1{margin-bottom:.5rem}
+.member-role{margin-top:0;font-size:1.15rem}
+.eyebrow a{text-decoration:none}

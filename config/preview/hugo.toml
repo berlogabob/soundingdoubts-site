@@ -1,0 +1,10 @@
+# Overrides for the GitHub Pages preview build (hugo --environment preview)
+[params]
+  teamPages = true
+
+[[cascade]]
+  [cascade._target]
+    path = "/team/*"
+  [cascade.build]
+    render = "always"
+    list = "always"
