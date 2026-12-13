@@ -105,3 +105,8 @@ nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text
 .m-cur{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.4em;text-decoration-color:var(--accent,var(--ink))}
 .m-hover{background:var(--accent,var(--brand))}
 .m-link{text-decoration:underline;text-decoration-color:var(--accent,var(--ink));text-decoration-thickness:2px;text-underline-offset:.15em}
+.palette-strip{display:flex;height:6px}
+.palette-strip span{flex:1}
+.palette-strip span:nth-child(1){background:#ffc100}.palette-strip span:nth-child(2){background:#ff9a00}.palette-strip span:nth-child(3){background:#ff7400}.palette-strip span:nth-child(4){background:#ff4d00}.palette-strip span:nth-child(5){background:#ff0000}
+.m-card-front{position:relative}
+.card-strip{position:absolute;left:0;right:0;bottom:0;height:8px}

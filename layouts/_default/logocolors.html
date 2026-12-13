@@ -7,12 +7,12 @@
   <div class="mock-grid">
     <figure class="m-desktop"><div class="m-browser">
       <div class="m-tabs"><span class="m-tab"><img src="{{ printf "logo/concepts/symbol-4B%s.svg" .suffix | relURL }}" width="16" height="16" alt="">Sounding Doubts</span></div>
-      <div class="m-page"><div class="bar m-bar"><span class="brand">{{ partial "brand.html" (dict "logo" "4B" "suffix" .suffix) }}</span><nav class="m-nav"><span>Services</span><span class="m-cur">Team</span><span>Contacts</span></nav></div>
+      <div class="m-page">{{ if .strip }}<div class="palette-strip" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>{{ end }}<div class="bar m-bar"><span class="brand">{{ partial "brand.html" (dict "logo" "4B" "suffix" .suffix) }}</span><nav class="m-nav"><span>Services</span><span class="m-cur">Team</span><span>Contacts</span></nav></div>
       <div class="m-hero"><p class="eyebrow">Critical thinking · Research · Evidence</p><p class="m-h">Data-driven solutions for your business</p>
       <p class="actions"><span class="button">Contact us</span> <span class="button m-hover">Contact us (hover)</span> <span class="m-link">See our services</span></p></div></div>
     </div></figure>
     <figure class="m-cards">
-      <div class="m-card m-card-front" style="background:{{ if eq .suffix "" }}#0A58CA{{ else if eq .suffix "-orange" }}#D8613C{{ else }}#111{{ end }}"><img src="{{ "logo/concepts/symbol-4B-white.svg" | relURL }}" width="88" height="88" alt=""></div>
+      <div class="m-card m-card-front" style="background:{{ .color | safeCSS }}"><img src="{{ "logo/concepts/symbol-4B-white.svg" | relURL }}" width="88" height="88" alt="">{{ if .strip }}<div class="palette-strip card-strip" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>{{ end }}</div>
       <div class="m-card m-card-back"><span class="brand">{{ partial "brand.html" (dict "logo" "4B" "suffix" .suffix) }}</span>
         <p><strong>Andrey Dyakov</strong><br><span class="muted">Engineer &amp; creative technologist</span></p>
         <p class="small">info@soundingdoubts.pt · +351 913 436 987<br>soundingdoubts.pt</p></div>
