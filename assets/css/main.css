@@ -101,3 +101,7 @@ nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text
 .hero{padding-top:clamp(3rem,9vw,7rem);padding-bottom:clamp(3rem,8vw,5.5rem)}
 .hero>*{max-width:46rem}
 .hero h2{font-size:clamp(2.6rem,7vw,4.75rem)}
+.m-nav span{font-size:1rem}
+.m-cur{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.4em;text-decoration-color:var(--accent,var(--ink))}
+.m-hover{background:var(--accent,var(--brand))}
+.m-link{text-decoration:underline;text-decoration-color:var(--accent,var(--ink));text-decoration-thickness:2px;text-underline-offset:.15em}
