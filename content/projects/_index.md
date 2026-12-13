@@ -1,7 +1,6 @@
 ---
 title: Projects
 description: "FlowGroove and TyLog: software made by Sounding Doubts."
-draft: true
 cascade:
   - _target:
       path: "/projects/**"

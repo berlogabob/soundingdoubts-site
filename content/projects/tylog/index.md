@@ -2,7 +2,6 @@
 title: "TyLog"
 role: "Local-first journal and research workspace"
 weight: 20
-draft: true
 icon_alt: "TyLog app icon"
 links:
   - name: "Download"

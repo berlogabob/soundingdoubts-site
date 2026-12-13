@@ -12,7 +12,8 @@ disableKinds = ["taxonomy", "term", "RSS"]
   phone = "+351 913 436 987"
   address = "Rua Aniceto do Rosário, 8 2º Esq., 2700-059 Amadora, Portugal"
 
-  toolsLive = false  # footer "Log in" links; shown on the preview until set to true
+  toolsLive = true  # footer "Log in" links (published 2026-12-13)
+  teamPages = true  # each team member has their own page (published 2026-12-13)
   [[params.tools]]
     name = "Webmail"
     url = "https://webmail.soundingdoubts.pt/"
@@ -37,10 +38,10 @@ disableKinds = ["taxonomy", "term", "RSS"]
     pageRef = "/contacts"
     weight = 30
 
-# Member pages under /team/ are built only where params.teamPages is true (preview); live keeps the grid only until approved.
+# Team member pages: render = "always" here would hide them on live again.
 [[cascade]]
   [cascade._target]
     path = "/team/*"
   [cascade.build]
-    render = "never"
+    render = "always"
     list = "always"

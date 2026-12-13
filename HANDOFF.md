@@ -20,17 +20,15 @@ Status as of 2026-12-13. Work was done with Claude in a project thread; this fil
 8. **Google Search Console**: verified with `static/googlee88bc1ac04d29e2f.html`. Sitemap submitted, status Success, 5 pages.
    - Play Console verification was mentioned by the coordinator but is **not in this repo**. Check whether it was done elsewhere.
 
-## 2. Preview-only, waiting for Andre to say "publish"
+## 2. Published on 2026-12-13 (Andre: "publish it")
 
-These are on `main` but are switched off in the live build. They show only on the preview.
+Built first behind switches on the preview, then switched on live the same evening:
 
-| Feature | How it is hidden on live | To publish |
-|---|---|---|
-| **Team member pages** (`/team/andrey/` etc.). Team list links to them; Andrey pinned first (`weight: 1`, `pinned: true`) | `hugo.toml` cascade `render = "never"` for `/team/*`; `config/preview/hugo.toml` sets `teamPages = true` + `render = "always"` | Move both settings from `config/preview/hugo.toml` into `hugo.toml` (set `teamPages = true`, cascade `render = "always"`) |
-| **Projects** page + home band: FlowGroove (flowgroove.app, GitHub `berlogabob/flutter-FlowGroove-app`), TyLog (GitHub `berlogabob/TypstSeq`, releases) | `draft: true` in `content/projects/_index.md` and both project pages | Remove `draft: true` from the three files |
-| **Footer "Log in" column**: Webmail, Cloud (Nextcloud), P5 Drummer (p5.js sketch) | `params.toolsLive = false` | Set `toolsLive = true` in `hugo.toml` |
+- **Team member pages** (`/team/andrey/`, `/team/kira/`, `/team/3d-innovation-studio/`). The Team grid links to each one; Andrey is pinned first (`weight: 1`, `pinned: true`). Switches: `teamPages = true` and the `/team/*` cascade `render = "always"` in `hugo.toml`.
+- **Projects** page and home band: FlowGroove (flowgroove.app, GitHub `berlogabob/flutter-FlowGroove-app`) and TyLog (GitHub `berlogabob/TypstSeq`, releases). `draft: true` removed.
+- **Footer "Log in" column**: Webmail, Cloud (Nextcloud), P5 Drummer (p5.js sketch). Switch: `toolsLive = true`.
 
-Pushing to `main` deploys the live site immediately, so preview-only work must stay behind these switches (or drafts).
+**Pattern for future work:** pushing to `main` deploys live immediately. To show something on the preview only, use `draft: true` (the preview builds with `--buildDrafts`) or a param switch overridden in `config/preview/hugo.toml`.
 Unlinked comparison pages `/logo-mockups/` and `/logo-colors/` exist on the preview only (removed in the live deploy step).
 
 ## 3. Open questions for Andre
@@ -62,7 +60,7 @@ Unlinked comparison pages `/logo-mockups/` and `/logo-colors/` exist on the prev
    Bio text, 1–3 short paragraphs.
    ```
 2. Add `photo.jpg` in the same folder: square, about 800×800. Strip EXIF/location data before committing (the repo is public).
-3. Push. The member appears on the Team page and the home Team band. Their own page appears on live once member pages are published (section 2).
+3. Push. The member appears on the Team page and the home Team band. Their own page is created automatically.
 
 ## 6. Where things live
 

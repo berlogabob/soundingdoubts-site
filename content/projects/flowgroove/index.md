@@ -2,7 +2,6 @@
 title: "FlowGroove"
 role: "Repertoire and setlist manager for bands"
 weight: 10
-draft: true
 icon_alt: "FlowGroove app icon"
 links:
   - name: "Open the app"
