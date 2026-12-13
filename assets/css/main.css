@@ -14,3 +14,4 @@ h1{font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.2}
 .card h2{margin-top:0;font-size:1.25rem}
 .role{color:var(--muted);margin-top:-.5rem}
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+.card img{width:200px;height:200px;border-radius:50%;object-fit:cover;display:block;margin-bottom:1rem}

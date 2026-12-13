@@ -1,2 +1,4 @@
 {{ define "main" }}<h1>{{ .Title }}</h1>{{ .Content }}
-<div class="cards">{{ range .Pages.ByWeight }}<article class="card"><h2>{{ .Title }}</h2>{{ with .Params.role }}<p class="role">{{ . }}</p>{{ end }}{{ .Content }}</article>{{ end }}</div>{{ end }}
+<div class="cards">{{ range .Pages.ByWeight }}{{ $p := . }}<article class="card">
+{{ with .Resources.GetMatch "photo.*" }}{{ $img := .Fill "400x400 webp q80" }}<img src="{{ $img.RelPermalink }}" width="200" height="200" alt="{{ $p.Params.photo_alt | default "" }}" loading="lazy">{{ end }}
+<h2>{{ .Title }}</h2>{{ with .Params.role }}<p class="role">{{ . }}</p>{{ end }}{{ .Content }}</article>{{ end }}</div>{{ end }}

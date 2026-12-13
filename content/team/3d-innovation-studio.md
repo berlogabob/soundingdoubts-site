@@ -1,6 +1,6 @@
 ---
 title: "3D Innovation Studio"
-role: "PLACEHOLDER role"
+role: "3D modeling, printing & carbon forming"
 weight: 30
 ---
-PLACEHOLDER bio.
+Our studio partner for 3D modeling and animation, visualization, 3D printing and carbon forming. See [services](/services/).
