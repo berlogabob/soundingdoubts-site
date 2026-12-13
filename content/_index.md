@@ -9,6 +9,6 @@ offers:
     text: "3D modeling and animation, visualization, 3D printing and carbon forming, from first sketch to finished part."
     link: "services"
 ---
-## Data-driven solutions for your business
+# Data-driven solutions for your business
 
 We question first and build second. Sounding Doubts helps you streamline operations and make better decisions, with our 3D Innovation Studio turning ideas into real objects.

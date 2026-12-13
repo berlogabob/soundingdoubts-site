@@ -1,6 +1,8 @@
 name: Build and deploy via FTP
-# Manual only until go-live is approved; then add: push: branches: [main]
+# Live since 2026-12-13: every push to main uploads changed files. clean_slate is only for a manual full reset.
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
     inputs:
       clean_slate:

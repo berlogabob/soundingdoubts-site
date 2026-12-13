@@ -21,7 +21,7 @@ li{margin:.35rem 0}
 .muted{color:var(--ink-2)}
 .small{font-size:.875rem}
 .eyebrow{font-size:.85rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);margin:0 0 1rem}
-.hero h2{font-size:clamp(2.4rem,6vw,4rem);margin:0 0 1.5rem}
+.hero h1{margin:0 0 1.5rem}
 /* header */
 .site-header{background:var(--base)}
 .bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem 2rem;padding-top:1.5rem;padding-bottom:1.5rem}
@@ -100,7 +100,7 @@ nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--brand)
 .page-head p{max-width:40rem}
 .hero{padding-top:clamp(3rem,9vw,7rem);padding-bottom:clamp(3rem,8vw,5.5rem)}
 .hero>*{max-width:46rem}
-.hero h2{font-size:clamp(2.6rem,7vw,4.75rem)}
+.hero h1{font-size:clamp(2.6rem,7vw,4.75rem)}
 .m-nav span{font-size:1rem}
 .m-cur{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.4em;text-decoration-color:var(--accent,var(--ink))}
 .m-hover{background:var(--accent,var(--brand))}
