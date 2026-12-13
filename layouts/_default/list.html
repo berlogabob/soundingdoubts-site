@@ -1,0 +1,2 @@
+{{ define "main" }}<h1>{{ .Title }}</h1>{{ .Content }}
+<div class="cards">{{ range .Pages.ByWeight }}<article class="card"><h2>{{ .Title }}</h2>{{ with .Params.role }}<p class="role">{{ . }}</p>{{ end }}{{ .Content }}</article>{{ end }}</div>{{ end }}

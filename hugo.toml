@@ -1,0 +1,24 @@
+baseURL = "https://soundingdoubts.pt/"
+languageCode = "en"
+title = "Sounding Doubts"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[params]
+  description = "Sounding Doubts: IT solutions and 3D Innovation Studio in Amadora, Portugal."
+  phone = "+351 913436987"
+  address = "Rua Aniceto do Rosário, 8 2º Esq., 2700-059 Amadora, Portugal"
+
+[menus]
+  [[menus.main]]
+    name = "Services"
+    pageRef = "/services"
+    weight = 10
+  [[menus.main]]
+    name = "Team"
+    pageRef = "/team"
+    weight = 20
+  [[menus.main]]
+    name = "Contacts"
+    pageRef = "/contacts"
+    weight = 30
