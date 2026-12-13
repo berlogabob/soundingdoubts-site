@@ -2,13 +2,13 @@
 @font-face{font-family:Inter;src:url(../fonts/inter-var.woff2) format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:Cardo;src:url(../fonts/cardo_normal_400.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Cardo;src:url(../fonts/cardo_normal_700.woff2) format("woff2");font-weight:700;font-display:swap}
-:root{--base:#f9f9f9;--base-2:#fff;--ink:#111;--ink-2:#636363;--line:#e6e6e6;--brand:#0a58ca;--content:40rem;--wide:76rem}
+:root{--base:#f9f9f9;--base-2:#fff;--ink:#111;--ink-2:#636363;--line:#e6e6e6;--brand:#ff4d00;--content:40rem;--wide:76rem}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--base);color:var(--ink);font:400 1.125rem/1.6 Inter,system-ui,sans-serif}
 img{max-width:100%;height:auto}
 a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em}
-a:hover{text-decoration:none}
+a:hover{text-decoration-color:var(--brand);text-decoration-thickness:2px}
 :focus-visible{outline:2px solid var(--brand);outline-offset:2px}
 h1,h2,h3{font-family:Cardo,Georgia,serif;font-weight:400;line-height:1.15;letter-spacing:-.01em}
 h1{font-size:clamp(2.4rem,6vw,4rem);margin:0 0 1.5rem}
@@ -30,7 +30,7 @@ li{margin:.35rem 0}
 .brand-name{font-weight:600;font-size:.95rem;letter-spacing:.08em;text-transform:uppercase}
 nav{display:flex;flex-wrap:wrap;gap:.25rem 1.75rem}
 nav a{text-decoration:none;font-size:1rem;padding:.5rem 0}
-nav a:hover{text-decoration:underline}
+nav a:hover{text-decoration:underline;text-decoration-color:var(--brand)}
 /* team */
 .people{display:grid;gap:3rem 2.5rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));padding-bottom:6rem}
 .person img,.person-mark{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:var(--base-2)}
@@ -78,11 +78,11 @@ nav a:hover{text-decoration:underline}
 .m-card-back .brand-name{font-size:.65rem}
 /* round 2 after critique */
 nav a{padding:.7rem 0}
-nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.4em}
+nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--brand);text-decoration-thickness:2px;text-underline-offset:.4em}
 .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .actions{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.75rem;margin-top:2rem}
 .button{display:inline-block;background:var(--ink);color:var(--base);text-decoration:none;padding:.8rem 1.5rem;border-radius:999px;font-weight:500}
-.button:hover{background:var(--brand);text-decoration:none}
+.button:hover{background:var(--brand);color:var(--ink);text-decoration:none}
 .band{border-top:1px solid var(--line)}
 .band-grid{padding-top:3rem;padding-bottom:4.5rem;display:grid;gap:1rem 2.5rem;grid-template-columns:1fr}
 @media (min-width:56rem){.band-grid{grid-template-columns:minmax(12rem,1fr) 3fr}}

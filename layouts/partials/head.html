@@ -13,7 +13,7 @@
 <link rel="preload" href="{{ "fonts/inter-var.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ $css.RelPermalink }}">
 {{ if .IsHome }}<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"{{ site.Title }}","url":"{{ site.BaseURL }}","telephone":"{{ site.Params.phone }}","address":{"@type":"PostalAddress","streetAddress":"Rua Aniceto do Rosário, 8 2º Esq.","postalCode":"2700-059","addressLocality":"Amadora","addressCountry":"PT"}}</script>{{ end }}
-{{ $l := site.Params.logo }}<link rel="icon" href="{{ printf "logo/concepts/symbol-%s.svg" $l | relURL }}" type="image/svg+xml">
+{{ $l := site.Params.logo }}<link rel="icon" href="{{ printf "logo/concepts/symbol-%s%s.svg" $l site.Params.logoColor | relURL }}" type="image/svg+xml">
 <link rel="icon" href="{{ "favicon-32.png" | relURL }}" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
 <meta name="theme-color" content="#f9f9f9">

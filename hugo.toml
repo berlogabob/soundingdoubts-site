@@ -5,7 +5,8 @@ enableRobotsTXT = true
 disableKinds = ["taxonomy", "term", "RSS"]
 
 [params]
-  logo = "4B"  # symbol: 4A squircle, 4B squircle negative, 4C circle, 4D circle negative
+  logo = "4B"
+  logoColor = "-ff4d00"  # symbol colour file suffix; red-orange #FF4D00  # symbol: 4A squircle, 4B squircle negative, 4C circle, 4D circle negative
   email = "info@soundingdoubts.pt"
   description = "Sounding Doubts: IT solutions and 3D Innovation Studio in Amadora, Portugal."
   phone = "+351 913 436 987"
