@@ -5,10 +5,10 @@ enableRobotsTXT = true
 disableKinds = ["taxonomy", "term", "RSS"]
 
 [params]
-  logo = "4A"  # symbol: 4A squircle, 4B squircle negative, 4C circle, 4D circle negative
+  logo = "4B"  # symbol: 4A squircle, 4B squircle negative, 4C circle, 4D circle negative
   email = "info@soundingdoubts.pt"
   description = "Sounding Doubts: IT solutions and 3D Innovation Studio in Amadora, Portugal."
-  phone = "+351 913436987"
+  phone = "+351 913 436 987"
   address = "Rua Aniceto do Rosário, 8 2º Esq., 2700-059 Amadora, Portugal"
 
 [menus]

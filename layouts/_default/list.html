@@ -1,4 +1,4 @@
-{{ define "main" }}<section class="content"><h1>{{ .Title }}</h1>{{ .Content }}</section>
+{{ define "main" }}<section class="wide page-head"><h1>{{ .Title }}</h1>{{ .Content }}</section>
 <div class="wide people">{{ range .Pages.ByWeight }}{{ $p := . }}<article class="person">
 {{ with .Resources.GetMatch "photo.*" }}{{ $img := .Fill "600x600 webp q80" }}<img src="{{ $img.RelPermalink }}" width="300" height="300" alt="{{ $p.Params.photo_alt | default "" }}" loading="lazy">{{ else }}<div class="person-mark"><img src="{{ printf "logo/concepts/symbol-%s.svg" site.Params.logo | relURL }}" width="96" height="96" alt=""></div>{{ end }}
 <h2>{{ .Title }}</h2>{{ with .Params.role }}<p class="muted">{{ . }}</p>{{ end }}{{ .Content }}</article>{{ end }}</div>{{ end }}

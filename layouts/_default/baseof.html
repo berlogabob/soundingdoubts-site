@@ -7,7 +7,7 @@
 <header class="site-header">
   <div class="wide bar">
     <a class="brand" href="{{ "" | relURL }}" aria-label="{{ site.Title }}, home">{{ partial "brand.html" (dict "logo" site.Params.logo) }}</a>
-    <nav aria-label="Main">{{ range site.Menus.main }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end }}</nav>
+    <nav aria-label="Main">{{ $cur := . }}{{ range site.Menus.main }}<a href="{{ .URL }}"{{ if or ($cur.IsMenuCurrent "main" .) ($cur.HasMenuCurrent "main" .) }} aria-current="page"{{ end }}>{{ .Name }}</a>{{ end }}</nav>
   </div>
 </header>
 <main>{{ block "main" . }}{{ end }}</main>

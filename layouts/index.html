@@ -1,1 +1,8 @@
-{{ define "main" }}<section class="hero content"><p class="eyebrow">Sounding Doubts</p>{{ .Content }}</section>{{ end }}
+{{ define "main" }}
+<section class="wide hero">{{ with .Params.tagline }}<p class="eyebrow">{{ . }}</p>{{ end }}{{ .Content }}
+<p class="actions"><a class="button" href="{{ "contacts/" | relURL }}">Contact us</a> <a href="{{ "services/" | relURL }}">See our services</a></p></section>
+<section class="band"><div class="wide band-grid"><h2 class="band-title">What we do</h2>
+<div class="offers">{{ range .Params.offers }}<article><h3>{{ .title }}</h3><p>{{ .text }}</p><p><a href="{{ printf "%s/" .link | relURL }}">Learn more<span class="visually-hidden"> about {{ .title }}</span></a></p></article>{{ end }}</div></div></section>
+{{ with site.GetPage "/team" }}<section class="band"><div class="wide band-grid"><h2 class="band-title">Team</h2>
+<div class="people people-small">{{ range .Pages.ByWeight }}<a class="person-link" href="{{ "team/" | relURL }}">{{ with .Resources.GetMatch "photo.*" }}{{ $img := .Fill "240x240 webp q80" }}<img src="{{ $img.RelPermalink }}" width="120" height="120" alt="" loading="lazy">{{ else }}<span class="person-mark"><img src="{{ printf "logo/concepts/symbol-%s.svg" site.Params.logo | relURL }}" width="48" height="48" alt=""></span>{{ end }}<span><strong>{{ .Title }}</strong><br><span class="muted">{{ .Params.role }}</span></span></a>{{ end }}</div></div></section>{{ end }}
+{{ end }}
