@@ -4,14 +4,30 @@
 {{ partial "head.html" . }}
 </head>
 <body>
-<header class="wrap">
-  <a class="logo" href="{{ "" | relURL }}">{{ site.Title }}</a>
-  <nav>{{ range site.Menus.main }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end }}</nav>
+<header class="site-header">
+  <div class="wide bar">
+    <a class="brand" href="{{ "" | relURL }}" aria-label="{{ site.Title }}, home">{{ partial "brand.html" (dict "logo" site.Params.logo) }}</a>
+    <nav aria-label="Main">{{ range site.Menus.main }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end }}</nav>
+  </div>
 </header>
-<main class="wrap">{{ block "main" . }}{{ end }}</main>
-<footer class="wrap">
-  <p>{{ site.Params.address }} · <a href="tel:{{ replace site.Params.phone " " "" }}">{{ site.Params.phone }}</a></p>
-  <p><a href="{{ "privacy-policy/" | relURL }}">Privacy Policy</a> · © {{ now.Year }} {{ site.Title }}</p>
+<main>{{ block "main" . }}{{ end }}</main>
+<footer class="site-footer">
+  <div class="wide cols">
+    <div>
+      <a class="brand" href="{{ "" | relURL }}">{{ partial "brand.html" (dict "logo" site.Params.logo) }}</a>
+      <p class="muted">IT solutions and 3D Innovation Studio.</p>
+    </div>
+    <div>
+      <h2>Contact</h2>
+      <p><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a><br><a href="tel:{{ replace site.Params.phone " " "" }}">{{ site.Params.phone }}</a></p>
+      <p class="muted">{{ site.Params.address }}</p>
+    </div>
+    <div>
+      <h2>Info</h2>
+      <p>{{ range site.Menus.main }}<a href="{{ .URL }}">{{ .Name }}</a><br>{{ end }}<a href="{{ "privacy-policy/" | relURL }}">Privacy Policy</a></p>
+    </div>
+  </div>
+  <p class="wide muted small">© {{ now.Year }} Sounding Doubts, Unipessoal, Lda</p>
 </footer>
 </body>
 </html>

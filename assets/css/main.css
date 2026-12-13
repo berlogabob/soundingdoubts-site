@@ -1,17 +1,78 @@
-:root{--fg:#111;--muted:#555;--bg:#fff;--line:#e5e5e5;--accent:#0a58ca}
-@media (prefers-color-scheme:dark){:root{--fg:#eee;--muted:#aaa;--bg:#111;--line:#333;--accent:#7db3ff}}
+/* Flat, clean look after WordPress Twenty Twenty-Four: Cardo headings, Inter text, off-white base. No JS, no motion. */
+@font-face{font-family:Inter;src:url(../fonts/inter-var.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Cardo;src:url(../fonts/cardo_normal_400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Cardo;src:url(../fonts/cardo_normal_700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--base:#f9f9f9;--base-2:#fff;--ink:#111;--ink-2:#636363;--line:#e6e6e6;--brand:#0a58ca;--content:40rem;--wide:76rem}
 *{box-sizing:border-box}
-body{margin:0;font:1.0625rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--fg);background:var(--bg)}
-.wrap{max-width:60rem;margin:0 auto;padding:1.25rem}
-header{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
-.logo{font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--fg);text-decoration:none}
-nav a{margin-left:1.25rem}
-nav a:first-child{margin-left:0}
-a{color:var(--accent)}
-h1{font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.2}
-.cards{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
-.card{border:1px solid var(--line);border-radius:.5rem;padding:1.25rem}
-.card h2{margin-top:0;font-size:1.25rem}
-.role{color:var(--muted);margin-top:-.5rem}
-footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
-.card img{width:200px;height:200px;border-radius:50%;object-fit:cover;display:block;margin-bottom:1rem}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--base);color:var(--ink);font:400 1.125rem/1.6 Inter,system-ui,sans-serif}
+img{max-width:100%;height:auto}
+a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em}
+a:hover{text-decoration:none}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+h1,h2,h3{font-family:Cardo,Georgia,serif;font-weight:400;line-height:1.15;letter-spacing:-.01em}
+h1{font-size:clamp(2.4rem,6vw,4rem);margin:0 0 1.5rem}
+h2{font-size:clamp(1.6rem,3.5vw,2.2rem);margin:2.5rem 0 1rem}
+h3{font-size:1.4rem;margin:2rem 0 .75rem}
+ul{padding-left:1.2rem}
+li{margin:.35rem 0}
+.wide{max-width:var(--wide);margin:0 auto;padding:0 clamp(1.25rem,4vw,3rem)}
+.content{max-width:calc(var(--content) + 2*clamp(1.25rem,4vw,3rem));margin:0 auto;padding:clamp(3rem,8vw,6rem) clamp(1.25rem,4vw,3rem)}
+.muted{color:var(--ink-2)}
+.small{font-size:.875rem}
+.eyebrow{font-size:.85rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);margin:0 0 1rem}
+.hero h2{font-size:clamp(2.4rem,6vw,4rem);margin:0 0 1.5rem}
+/* header */
+.site-header{background:var(--base)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem 2rem;padding-top:1.5rem;padding-bottom:1.5rem}
+.brand{display:inline-flex;align-items:center;gap:.75rem;text-decoration:none}
+.brand-symbol{width:36px;height:36px;flex:none}
+.brand-name{font-weight:600;font-size:.95rem;letter-spacing:.08em;text-transform:uppercase}
+nav{display:flex;flex-wrap:wrap;gap:.25rem 1.75rem}
+nav a{text-decoration:none;font-size:1rem;padding:.5rem 0}
+nav a:hover{text-decoration:underline}
+/* team */
+.people{display:grid;gap:3rem 2.5rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));padding-bottom:6rem}
+.person img,.person-mark{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:var(--base-2)}
+.person-mark{display:grid;place-items:center}
+.person-mark img{width:40%;aspect-ratio:1}
+.person h2{font-size:1.6rem;margin:1.25rem 0 .25rem}
+.person p{font-size:1rem}
+/* footer */
+.site-footer{border-top:1px solid var(--line);padding:4rem 0 2rem;font-size:1rem}
+.cols{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))}
+.site-footer h2{font-family:Inter,system-ui,sans-serif;font-size:.85rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;margin:0 0 1rem;color:var(--ink-2)}
+.site-footer .brand{margin-bottom:.5rem}
+.site-footer .small{margin-top:3rem}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:auto}}
+/* logo mockups page */
+.mock-list{padding-bottom:6rem}
+.mock{border-top:1px solid var(--line);padding:2rem 0 3rem}
+.mock h2{margin-top:0}
+.mock-grid{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));align-items:start}
+.mock figure{margin:0}
+.mock figcaption{font-size:.85rem;color:var(--ink-2);margin-top:.6rem}
+.m-desktop{grid-column:1/-1}
+.m-browser{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#e9e9e9}
+.m-tabs{padding:.5rem .75rem 0}
+.m-tab{display:inline-flex;align-items:center;gap:.5rem;background:var(--base);border-radius:8px 8px 0 0;padding:.45rem .9rem;font-size:.8rem}
+.m-page{background:var(--base)}
+.m-bar{padding:1.25rem 2rem}
+.m-bar nav span{font-size:1rem}
+.m-hero{padding:2.5rem 2rem 3rem}
+.m-h{font-family:Cardo,Georgia,serif;font-size:clamp(1.8rem,4vw,3rem);line-height:1.15;margin:0}
+.m-phone .m-screen{width:17rem;max-width:100%;aspect-ratio:9/14;border:10px solid #1b1b1b;border-radius:2rem;background:var(--base);padding:1rem 1.1rem;overflow:hidden}
+.m-pbar{padding-bottom:2.5rem}
+.m-phone .brand-name{font-size:.75rem}
+.m-phone .brand-symbol{width:28px;height:28px}
+.m-phone .m-h{font-size:1.9rem}
+.m-darkbox{background:#111;color:#eee;border-radius:10px;padding:2rem;display:flex;flex-direction:column;gap:1.5rem}
+.m-icons{display:flex;align-items:flex-end;gap:1rem}
+.m-cards{display:flex;flex-wrap:wrap;gap:1rem}
+.m-cards figcaption{flex-basis:100%}
+.m-card{width:15rem;aspect-ratio:85/55;border-radius:4px;box-shadow:0 0 0 1px var(--line)}
+.m-card-front{background:var(--brand);display:grid;place-items:center}
+.m-card-back{background:#fff;padding:1rem 1.1rem;font-size:.75rem;line-height:1.4;display:flex;flex-direction:column;justify-content:space-between}
+.m-card-back p{margin:0}
+.m-card-back .brand-symbol{width:24px;height:24px}
+.m-card-back .brand-name{font-size:.65rem}

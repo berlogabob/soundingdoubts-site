@@ -1,0 +1,30 @@
+{{ define "main" }}
+<section class="content"><h1>{{ .Title }}</h1>{{ .Content }}</section>
+<div class="wide mock-list">
+{{ range .Params.logos }}{{ $k := .key }}
+<section class="mock">
+  <h2>{{ .name }}</h2>
+  <div class="mock-grid">
+    <figure class="m-desktop"><div class="m-browser">
+      <div class="m-tabs"><span class="m-tab"><img src="{{ printf "logo/concepts/symbol-%s.svg" $k | relURL }}" width="16" height="16" alt="">Sounding Doubts</span></div>
+      <div class="m-page"><div class="bar m-bar"><span class="brand">{{ partial "brand.html" (dict "logo" $k) }}</span><nav><span>Services</span><span>Team</span><span>Contacts</span></nav></div>
+      <div class="m-hero"><p class="eyebrow">Sounding Doubts</p><p class="m-h">Data-driven solutions for your business</p></div></div>
+    </div><figcaption>Desktop header and browser tab (16 px icon)</figcaption></figure>
+    <figure class="m-phone"><div class="m-screen">
+      <div class="m-pbar"><span class="brand">{{ partial "brand.html" (dict "logo" $k) }}</span></div>
+      <p class="eyebrow">Sounding Doubts</p><p class="m-h">Data-driven solutions for your business</p>
+    </div><figcaption>Phone</figcaption></figure>
+    <figure class="m-dark"><div class="m-darkbox"><span class="brand">{{ partial "brand.html" (dict "logo" $k "suffix" "-dark") }}</span>
+      <span class="m-icons"><img src="{{ printf "logo/concepts/symbol-%s-white.svg" $k | relURL }}" width="32" height="32" alt=""><img src="{{ printf "logo/concepts/symbol-%s-white.svg" $k | relURL }}" width="16" height="16" alt=""></span></div>
+      <figcaption>Dark background, 32 and 16 px</figcaption></figure>
+    <figure class="m-cards">
+      <div class="m-card m-card-front"><img src="{{ printf "logo/concepts/symbol-%s-white.svg" $k | relURL }}" width="88" height="88" alt=""></div>
+      <div class="m-card m-card-back"><span class="brand">{{ partial "brand.html" (dict "logo" $k) }}</span>
+        <p><strong>Andrey Dyakov</strong><br><span class="muted">Engineer &amp; creative technologist</span></p>
+        <p class="small">info@soundingdoubts.pt · +351 913 436 987<br>soundingdoubts.pt</p></div>
+      <figcaption>Business card, front and back (85 × 55 mm)</figcaption></figure>
+  </div>
+</section>
+{{ end }}
+</div>
+{{ end }}
