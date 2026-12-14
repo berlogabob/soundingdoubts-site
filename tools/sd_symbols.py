@@ -1,4 +1,4 @@
-"""SD symbol 4B and friends as plain SVG paths. Outer shape: Figma-style smoothed squircle (corner smoothing).
+"""SD symbol 4B as a plain SVG path (writes static/logo.svg). Outer shape: Figma-style smoothed squircle (corner smoothing).
 Inner contours are true offsets of the outer shape (shapely buffer), so the ring keeps one thickness all round."""
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -33,8 +33,6 @@ def shape(key):
 def svg(geom, col):
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64"><path fill="{col}" fill-rule="evenodd" d="{path(geom)}"/></svg>'
 if __name__ == "__main__":
-    out = sys.argv[1]; os.makedirs(out, exist_ok=True)
-    g = shape("4B")
-    for suf, col in (("", "#0A58CA"), ("-dark", "#7DB3FF"), ("-black", "#000000"), ("-white", "#FFFFFF"),
-                     ("-ink", "#111111"), ("-orange", "#D8613C"), ("-ff7400", "#FF7400"), ("-ff4d00", "#FF4D00")):
-        open(f"{out}/symbol-4B{suf}.svg", "w").write(svg(g, col))
+    # the site's only logo file: 4B in red-orange #FF4D00 (design source: design/logo.figcraft)
+    out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "static", "logo.svg")
+    open(out, "w").write(svg(shape("4B"), "#FF4D00"))

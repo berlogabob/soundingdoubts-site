@@ -18,7 +18,7 @@ jobs:
         with:
           hugo-version: "0.140.2"
           extended: true
-      - run: hugo --minify && rm -rf public/logo-mockups public/logo-colors
+      - run: hugo --minify
       - uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_SERVER }}
