@@ -1,6 +1,6 @@
 ---
 title: Projects
-description: "FlowGroove and TyLog: software made by Sounding Doubts."
+description: "FlowGroove and Anthorum: software made by Sounding Doubts."
 cascade:
   - _target:
       path: "/projects/**"

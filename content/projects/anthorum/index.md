@@ -1,9 +1,11 @@
 ---
-title: "TyLog"
+title: "Anthorum"
 role: "Local-first journal and research workspace"
 weight: 20
-icon_alt: "TyLog app icon"
+icon_alt: "Anthorum app icon"
 links:
+  - name: "Website"
+    url: "https://anthorum.org"
   - name: "Download"
     url: "https://github.com/berlogabob/TypstSeq/releases"
   - name: "GitHub"

@@ -25,7 +25,7 @@ Status as of 2026-12-13. Work was done with Claude in a project thread; this fil
 Built first behind switches on the preview, then switched on live the same evening:
 
 - **Team member pages** (`/team/andrey/`, `/team/kira/`, `/team/3d-innovation-studio/`). The Team grid links to each one; Andrey is pinned first (`weight: 1`, `pinned: true`). Switches: `teamPages = true` and the `/team/*` cascade `render = "always"` in `hugo.toml`.
-- **Projects** page and home band: FlowGroove (flowgroove.app, GitHub `berlogabob/flutter-FlowGroove-app`) and TyLog (GitHub `berlogabob/TypstSeq`, releases). `draft: true` removed.
+- **Projects** page and home band: FlowGroove (flowgroove.app, GitHub `berlogabob/flutter-FlowGroove-app`) and Anthorum, formerly TyLog (anthorum.org; GitHub `berlogabob/TypstSeq`, releases). `draft: true` removed.
 - **Footer "Log in" column**: Webmail, Cloud (Nextcloud), P5 Drummer (p5.js sketch). Switch: `toolsLive = true`.
 
 **Pattern for future work:** pushing to `main` deploys live immediately. To show something on the preview only, use `draft: true` (the preview builds with `--buildDrafts`) or a param switch overridden in `config/preview/hugo.toml`.
